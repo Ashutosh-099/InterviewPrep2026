@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/decode-string/
 class Solution:
     def decodeString(self, s: str) -> str:
         stack = []

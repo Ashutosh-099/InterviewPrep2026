@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/combination-sum/
 def generateCombinations(nums, idx, target, curr, result):
     if target == 0:
         result.append(curr)

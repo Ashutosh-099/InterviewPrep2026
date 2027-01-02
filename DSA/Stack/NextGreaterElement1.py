@@ -1,4 +1,4 @@
-# https://leetcode.com/problems/next-greater-element-i/description
+# Link: https://leetcode.com/problems/next-greater-element-i/description/
 class Solution:
     def nextGreaterElement(self, nums1: list[int], nums2: list[int]) -> list[int]:
         stack = []

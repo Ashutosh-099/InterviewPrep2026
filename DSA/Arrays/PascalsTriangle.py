@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/pascals-triangle/
 class Solution:
     def generate(self, numRows: int) -> list[list[int]]:
         result = [[1]]

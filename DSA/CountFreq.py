@@ -1,3 +1,4 @@
+# Link: https://www.geeksforgeeks.org/problems/frequency-of-elements-1587115620/1
 # Count frequency of elements in an array
 
 def count_frequency(arr):

@@ -1,3 +1,4 @@
+# Link: https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1
 # Rotate Array by K Positions to the Left
 def rotate_array_by_k(nums, k):
     if len(nums) < 2:

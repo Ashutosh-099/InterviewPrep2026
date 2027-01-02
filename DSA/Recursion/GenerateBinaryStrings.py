@@ -1,3 +1,4 @@
+# Link: https://www.geeksforgeeks.org/problems/generate-binary-strings/1
 # Generate Binary Strings Without Consecutive 1s
 # Given an integer n, return all binary strings of length n that do not contain consecutive 1s. Return the result in lexicographically increasing order.
 

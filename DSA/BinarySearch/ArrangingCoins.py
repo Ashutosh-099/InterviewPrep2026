@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/arranging-coins/
 class Solution:
     def arrangeCoins(self, n: int) -> int:
         low = 1

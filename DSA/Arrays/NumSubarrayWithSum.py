@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/binary-subarrays-with-sum/
 # Prefix Sum
 class Solution:
     def numSubarraysWithSum(self, nums: list[int], goal: int) -> int:

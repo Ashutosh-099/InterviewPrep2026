@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/validate-stack-sequences/
 class Solution:
     def validateStackSequences(self, pushed: list[int], popped: list[int]) -> bool:
         stack = []

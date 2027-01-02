@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/sum-of-all-subset-xor-totals/
 class Solution:
     def subsetXORSum(self, nums: list[int]) -> int:
         result = 0

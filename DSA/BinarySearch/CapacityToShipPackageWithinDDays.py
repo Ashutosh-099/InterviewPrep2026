@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/
 class Solution:
     def shipWithinDays(self, weights: list[int], days: int) -> int:
         low = max(weights)

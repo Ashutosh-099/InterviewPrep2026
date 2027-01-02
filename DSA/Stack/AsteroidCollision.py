@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/asteroid-collision/
 class Solution:
     def asteroidCollision(self, asteroids: list[int]) -> list[int]:
         stack = []

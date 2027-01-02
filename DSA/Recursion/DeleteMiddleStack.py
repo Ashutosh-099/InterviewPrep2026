@@ -1,3 +1,4 @@
+# Link: https://www.geeksforgeeks.org/problems/delete-middle-element-of-a-stack/1
 # Delete Middle Element in Stack using Recursion
 def deleteMiddle(stack, k):
     if len(stack) == 0:

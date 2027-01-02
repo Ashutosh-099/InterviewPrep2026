@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/subsets/
 class Solution:
     def power(self, input, idx, output, result):
         if len(input) == idx:

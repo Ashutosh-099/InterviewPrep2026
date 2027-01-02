@@ -1,4 +1,4 @@
-# https://leetcode.com/problems/letter-case-permutation/
+# Link: https://leetcode.com/problems/letter-case-permutation/
 class Solution:
     def generatePermutations(self, s, curr, result) -> list[str]:
         if s == "":

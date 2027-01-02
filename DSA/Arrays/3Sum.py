@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/3sum/
 class Solution:
     def threeSum(self, nums: list[int]) -> list[list[int]]:
         nums.sort()

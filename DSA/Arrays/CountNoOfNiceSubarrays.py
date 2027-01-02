@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/count-number-of-nice-subarrays/
 # Prefix Sum
 class Solution:
     def numberOfSubarrays(self, nums: list[int], k: int) -> int:

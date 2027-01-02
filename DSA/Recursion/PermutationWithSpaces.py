@@ -1,3 +1,4 @@
+# Link: https://www.geeksforgeeks.org/problems/permutation-with-spaces3627/1
 # Given a string s, generate all possible strings by optionally inserting a single space between every pair of adjacent characters. Return all such strings in lexicographically increasing order.
 
 class Solution:

@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/contiguous-array/
 class Solution:
     def findMaxLength(self, nums: List[int]) -> int:
         count = 0

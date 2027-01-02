@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/generate-parentheses/
 class Solution:
     def generate(self, s: str, opening:int, closing:int, size:int, result: list[str]) -> None:
         if len(s) == 2 * size:

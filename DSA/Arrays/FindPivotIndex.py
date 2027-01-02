@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/find-pivot-index/
 # Prefix Sum
 class Solution:
     def pivotIndex(self, nums: list[int]) -> int:

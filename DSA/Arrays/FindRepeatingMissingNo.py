@@ -1,3 +1,4 @@
+# Link: https://www.geeksforgeeks.org/problems/find-missing-and-repeating2512/1
 # Swap Sort
 def findMissingRepeatingNumbers(nums):
     for i in range(len(nums)):

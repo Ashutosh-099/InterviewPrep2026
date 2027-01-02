@@ -1,3 +1,4 @@
+# Link: https://www.geeksforgeeks.org/problems/subset-sums2230/1
 def subsets(nums, idx, sum, result):
     if idx == len(nums):
         result.append(sum)

@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/valid-perfect-square/
 class Solution:
     def isPerfectSquare(self, num: int) -> bool:
         if num == 0 or num == 1:

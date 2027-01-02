@@ -1,3 +1,4 @@
+# Link: https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1
 # Union of two sorted array, The elements in the union must be in ascending order. The union of two arrays is an array where all values are distinct and are present in either the first array, the second array, or both.
 def unionArray(nums1, nums2):
     i = 0

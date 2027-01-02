@@ -1,3 +1,4 @@
+# Link: https://www.geeksforgeeks.org/problems/check-if-there-exists-a-subsequence-with-sum-k/1
 def checkSubsequenceWithSumK(arr, idx, k, sum) -> bool:
     if idx == len(arr):
         return sum == k

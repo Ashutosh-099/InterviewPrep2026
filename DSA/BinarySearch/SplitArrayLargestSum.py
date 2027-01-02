@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/split-array-largest-sum/
 class Solution:
     def splitArray(self, nums: list[int], k: int) -> int:
         def canSplit(largest:int) -> bool:

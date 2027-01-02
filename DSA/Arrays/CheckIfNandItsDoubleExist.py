@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/check-if-n-and-its-double-exist/description/
 class Solution:
     def checkIfExist(self, arr: list[int]) -> bool:
         unique = {}

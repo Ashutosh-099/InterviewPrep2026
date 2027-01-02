@@ -1,3 +1,4 @@
+# Link: https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1
 # GCD of two numbers
 
 # Brute force approach

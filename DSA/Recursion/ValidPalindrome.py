@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/valid-palindrome/
 # Given a string s, return true if it is a palindrome, or false otherwise.
 class Solution:
     def check(self, s:str, index:int) -> bool:

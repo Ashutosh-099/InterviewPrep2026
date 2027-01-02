@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/combinations/
 class Solution:
     def combine(self, n: int, k: int) -> list[list[int]]:
         result = []

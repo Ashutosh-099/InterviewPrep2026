@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/
 # Sorted Matrix in non-increasing order, count the number of negative numbers in the matrix.
 class Solution:
     def countNegatives(self, grid: list[list[int]]) -> int:

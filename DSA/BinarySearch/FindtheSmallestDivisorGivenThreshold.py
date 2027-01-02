@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/
 class Solution:
     def getCurrentThreshold(self, nums:list[int], value: int) -> int:
         total = 0

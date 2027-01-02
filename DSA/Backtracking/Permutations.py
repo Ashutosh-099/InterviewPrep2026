@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/permutations/
 class Solution:
     def permute(self, nums: list[int]) -> list[list[int]]:
         result = []

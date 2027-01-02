@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/peak-index-in-a-mountain-array/
 class Solution:
     def peakIndexInMountainArray(self, arr: list[int]) -> int:
         low = 0

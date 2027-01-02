@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/
 class Solution:
     def isVowel(self, char: str) -> bool:
         return char == 'a' or char == 'e' or char == 'i' or char == 'o' or char == 'u'

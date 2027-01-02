@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/count-good-numbers/
 # Brute Force Solution
 def countGoodNumbers(self, n: int) -> int:
     if n == 1:

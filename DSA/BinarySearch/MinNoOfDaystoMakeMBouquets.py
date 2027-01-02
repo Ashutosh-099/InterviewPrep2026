@@ -1,3 +1,4 @@
+# Link: https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/
 class Solution:
     def minDays(self, bloomDay: list[int], m: int, k: int) -> int:
         low = min(bloomDay)

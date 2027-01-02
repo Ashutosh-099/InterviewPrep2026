@@ -1,3 +1,4 @@
+# Link: https://www.geeksforgeeks.org/problems/perfect-sum-problem5633/1
 def checkSubsequenceWithSumK(arr, idx, k, sum):
     if idx == len(arr):
         return 1 if sum == k else 0

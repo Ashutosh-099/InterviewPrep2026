@@ -1,3 +1,4 @@
+# Link: https://www.geeksforgeeks.org/problems/lcm-and-gcd4516/1
 # Find LCM Betwen Two Numbers
 # Formula: : LCM(a, b) = a * b / GCD(a, b)
 
